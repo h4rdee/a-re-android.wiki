@@ -53,12 +53,8 @@ So, let's try to create `hello-world` plugin:
 <br>`hello.py`:<br>
 ```py
 class HelloWorldPlugin:
-    def __init__(self, plugin_obj, gui):
-        self.load()
-
-    def load(self) -> None:
+    def __init__(self, plugin_obj, gui) -> None:
         pass
-
 
 def __init__(plugin_obj, gui) -> None:
     plugin = HelloWorldPlugin(plugin_obj, gui)
