@@ -7,7 +7,10 @@ First of all, let's have a look at how plugins manager parsing plugin and how it
 
 in [`plugins.py`](https://github.com/h4rdee/a-re-android/blob/main/plugins.py) we have 2 classes: <br>
 - [`Plugin`](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L8), which is basically a wrapper of json plugin config <br>
-- [`PluginsManager`](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L71) which is doing important stuff, [walking through all potential plugins](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L80) and [checks if it's valid or not](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L85)
+- [`PluginsManager`](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L71) which is doing important stuff:
+    - [walking through all potential plugins](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L80)
+    - [checks if it's valid or not](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L85) 
+    - and finally, [calling plugins `__init__` routine](https://github.com/h4rdee/a-re-android/blob/5d713e13441f81d1086e2ae24f35c20f32e433be/plugins.py#L66)
 
 So in order to make your plugin visible to A:RE you basically have to do 3 things, which we will look at by making example plugin:
 - Making a plugin folder in `/plugins/your_awesome_plugin`
