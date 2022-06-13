@@ -13,8 +13,8 @@ Plugin can also ask if you want it to uncompress decrypted file if it detects so
 ## What can go wrong
 - xxtea key is not 16-bytes long
 - xxtea key is incorrect
-- selected file was encrypted using preambula (plugin can't work with that yet, but you can always remove preambula yourself!)
+- selected file was encrypted using preamble (plugin can't work with that yet, but you can always remove preamble yourself!)
 - selected file is not jsc/jsc2/luac file
 
 ## What to be improved (TODO)
-- preambula support
+- preamble support
