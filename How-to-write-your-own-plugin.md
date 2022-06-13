@@ -1,4 +1,6 @@
-## Interested in contributing by writing your own custom plugins?
+# Interested in contributing by writing your own custom plugins?
+
+### 1. Booting up
 This article will guide you through whole process, so you (hopefully) understand all the magic hidden behind plugin manager and plugins for A:RE in general
 <br><br>
 First of all, let's have a look at how plugins manager parsing plugin and how it decides if it valid or not: <br>
@@ -25,7 +27,8 @@ Json config should be written as followed:
     }
 }
 ```
-<br><br>
+--------------------------------------------------------------------------------------------
+### 2. Our first actual plugin
 So, let's try to create `hello-world` plugin:
 1. I'm making a new subfolder in `plugins` folder, called `hello-world` <br>
 ![image](https://user-images.githubusercontent.com/37783231/173292882-ebc577ec-ec08-42df-b15f-5f0bef5a09bc.png)
@@ -59,7 +62,9 @@ class HelloWorldPlugin:
 def __init__(plugin_obj, gui) -> None:
     plugin = HelloWorldPlugin(plugin_obj, gui)
 ```
-3. That's already enough for plugins manager to locate and validate this plugin, but can we add some actual functionality? <br>
+--------------------------------------------------------------------------------------------
+### 3. Enhancing our plugin!
+That's already enough for plugins manager to locate and validate this plugin, but can we add some actual functionality? <br>
 We can use [`GUI`](https://github.com/h4rdee/a-re-android/blob/main/gui.py), [`Logger`](https://github.com/h4rdee/a-re-android/blob/main/logger.py) and [`Plugin info from config`](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L8) to do so! <br>
 Let's try to make a button which will print 'Hi!' to a logger box and also add a documentation link from our json config: <br>
 ```py
@@ -104,5 +109,6 @@ class HelloWorldPlugin:
 def __init__(plugin_obj, gui) -> None:
     plugin = HelloWorldPlugin(plugin_obj, gui)
 ```
-### And that's what we got! <br>
+--------------------------------------------------------------------------------------------
+### 4. And that's what we got! <br>
 ![image](https://user-images.githubusercontent.com/37783231/173296445-530e7eea-d54f-4bf4-a8d6-b3f0102a8f91.png)
