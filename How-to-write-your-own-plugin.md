@@ -49,8 +49,6 @@ So, let's try to create `hello-world` plugin:
 ```
 <br>`hello.py`:<br>
 ```py
-import webbrowser
-
 class HelloWorldPlugin:
     def __init__(self, plugin_obj, gui):
         self.load()
