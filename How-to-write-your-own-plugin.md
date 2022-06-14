@@ -5,7 +5,7 @@ This article will guide you through whole process, so you (hopefully) understand
 <br><br>
 First of all, let's have a look at how plugins manager parsing plugin and how it decides if it valid or not: <br>
 
-in [`plugins.py`](https://github.com/h4rdee/a-re-android/blob/main/plugins.py) we have 2 classes: <br>
+in [`plugins_manager.py`](https://github.com/h4rdee/a-re-android/blob/main/plugins_manager.py) we have 2 classes: <br>
 - [`Plugin`](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L8), which is basically a wrapper of json plugin config <br>
 - [`PluginsManager`](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L71) which is doing important stuff:
     - [walking through all potential plugins](https://github.com/h4rdee/a-re-android/blob/0f4495f047be0f4a4cf3ea533746abff2e250532/plugins.py#L80)
